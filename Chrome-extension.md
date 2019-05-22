@@ -1,7 +1,7 @@
 # How to install Chrome extension in development mode
 
 
-1. Download development version from [link](https://firebasestorage.googleapis.com/v0/b/gorewind-8b372.appspot.com/o/extensions%2Fv.1.0.6.zip?alt=media&token=12387e91-e241-46f1-b2da-a5f83dc6fd29)
+1. Download development version from [link](https://firebasestorage.googleapis.com/v0/b/gorewind-8b372.appspot.com/o/extensions%2F1_0_6.zip?alt=media&token=550314ac-ec04-47c0-89da-9d5333f4de9b)
 2. Unzip downloaded file (double click)
 3. Visit `chrome://extensions` in Chrome
 4. Enable 'Developer mode' in top right corner
