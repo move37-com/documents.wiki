@@ -1,4 +1,4 @@
-# How to install Chrome extension in development mode
+# How to install Chrome extension in debug mode
 
 1. Visit `chrome://extensions` in Chrome
 2. Enable 'Developer mode' in top right corner
