@@ -1,4 +1,4 @@
-# How to install Firefox extension from file
+# How to install Firefox extension from link in application
 
 
 1. Download version from [link](https://firebasestorage.googleapis.com/v0/b/gorewind-8b372.appspot.com/o/extensions%2Ffirefox_1.0.6.xpi?alt=media&token=a79e3a5b-462d-4969-b9af-c22519e1d731)
