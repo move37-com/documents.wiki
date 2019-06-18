@@ -5,7 +5,7 @@
 2. Unzip downloaded file (double click)
 3. Visit `chrome://extensions` in Chrome
 4. Enable 'Developer mode' in top right corner
-5. Thank click 'Load unpacked'
+5. Then click 'Load unpacked'
 6. Select unziped folder
 7. 🎉 That's it. In top right corner shoud be displayed GoRewind icon
 
