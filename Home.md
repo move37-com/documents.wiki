@@ -1,10 +1,8 @@
-Welcome to the documents wiki!
-
-Just downloaded ScreenomeX and want to manually (re-)install the browser plugins?
+## Just downloaded ScreenomeX and want to manually (re-)install the browser plugins?
 
 [How to install the ScreenomeX browser plugins and addons](https://github.com/move37-com/documents/wiki/Chrome-and-Firefox-extensions)
 
-Are you a developer?
+## Are you a developer?
 
 ### Development
 
