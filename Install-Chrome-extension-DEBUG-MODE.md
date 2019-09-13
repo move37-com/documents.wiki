@@ -1,7 +1,9 @@
-# How to install Chrome extension in debug mode
+# How to install the Chrome extension in debug mode
 
-1. Visit `chrome://extensions` in Chrome
-2. Enable 'Developer mode' in top right corner
-3. Then click 'Load unpacked'
-4. Select folder from project `GoRewind/BrowsersExtension/BrowsersExtension/Chrome/Debug`
-7. 🎉 That's it. In top right corner should be displayed GoRewind icon with debug title
+1. First generate your Chrome Extension Manifest thusly:
+`cd PROJECT_ROOT/BrowsersExtension && ./util/generate_manifest.sh Chrome`
+2. Visit `chrome://extensions` in Chrome
+3. Enable 'Developer mode' in top right corner
+4. Click 'Load unpacked'
+5. Select the browser extension folder `PROJECT_ROOT/BrowsersExtension/src`
+6. 🎉 That's it. The top right corner of your browser should now show the ScreenomeX Debug Extension
